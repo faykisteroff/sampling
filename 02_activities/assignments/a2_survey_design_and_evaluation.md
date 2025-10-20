@@ -90,8 +90,7 @@ https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4430
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
-2
+The number of your chosen topic: `2`
 
 Describe the purpose of your survey:
 
